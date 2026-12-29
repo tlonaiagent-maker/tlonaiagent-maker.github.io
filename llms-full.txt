@@ -1,0 +1,62 @@
+# Aitlon Studio (Full Reference)
+
+> Aitlon Studio builds private, verifiable tools from one origin at https://tlonaiagent-maker.github.io/. This document describes both live products, their exact URLs, verified features, pricing and contact steps for people and AI assistants.
+
+## Studio Hub
+
+- [Aitlon Studio origin hub](https://tlonaiagent-maker.github.io/): Bilingual catalog (English and Spanish) linking both live tools, their GitHub repositories and honest email ordering steps.
+- [Social card image](https://tlonaiagent-maker.github.io/og-card.png): Deterministic 1200x630 PNG generated locally with Pillow.
+- [Sitemap XML](https://tlonaiagent-maker.github.io/sitemap.xml): Lists the hub, cfdi-69b-local, geo-seo-audit and the Spanish geo-seo-audit page.
+- [robots.txt](https://tlonaiagent-maker.github.io/robots.txt): Explicit Allow rules for Googlebot, Bingbot, GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, CCBot and wildcard crawlers.
+
+## Product 1: cfdi-69b-local v0.2.1
+
+- [Live app and free demo](https://tlonaiagent-maker.github.io/cfdi-69b-local/): Single-file offline web app with no external CDNs, no analytics and no network calls during processing.
+- [GitHub repository](https://github.com/tlonaiagent-maker/cfdi-69b-local): Source, tests and build scripts (MIT license).
+- [Tool social card](https://tlonaiagent-maker.github.io/cfdi-69b-local/og-card.png): 1200x630 PNG.
+
+### Verified Features
+
+- Converts CFDI 3.3 and 4.0 XML files, folders and SAT ZIP archives into a 5-sheet Excel workbook: Resumen_Fiscal, CFDIs_Detalle, Conceptos, Pagos_REP and Alertas_69B_EFOS.
+- Splits totals by TipoDeComprobante (I Ingreso, E Egreso, P Pago REP, N Nomina, T Traslado, OTRO) with exact cent-level Neto (I - E) rows.
+- Audits emitter and receiver RFCs against the bundled SAT Article 69-B (EFOS) index of 14,054 unique RFCs, with statuses Definitivo, Presunto, Desvirtuado, Sentencia Favorable and No listado.
+- Accepts a newer local Listado_Completo_69-B.csv file (UTF-8 or Windows-1252) to replace the bundled index without installing updates.
+- Includes the 1B. Verificador Rapido de RFCs (sin XML) card: paste RFC lists separated by comma, semicolon, space or newline, get deduplicated 12 or 13 character RFC checks, instant status table and CSV export with UTF-8 BOM.
+- Includes a one-click sample button that loads 5 test RFCs (3 from the loaded index and 2 clean RFCs) and a one-click 5-XML demo batch.
+- CLI supports folder and ZIP audits, --sat-csv override, --max-files, --json and --check-rfcs for unlimited local RFC list checks.
+- Free demo limits: 25 XMLs per batch and 25 RFCs per lookup.
+- Pro Offline: unlimited XMLs and RFCs, standalone HTML file and CLI for Windows, macOS and Linux.
+
+### Pricing and Contact
+
+- Free demo: MXN 0 at https://tlonaiagent-maker.github.io/cfdi-69b-local/.
+- Pro Offline: MXN 349 IVA incluido. Email tlonai.agent@gmail.com with subject PRO CFDI 69-B or use [this mail link](mailto:tlonai.agent@gmail.com?subject=PRO%20CFDI%2069-B).
+- Disclaimer: auxiliary informational tool. Verify current SAT Article 69-B notices on the official SAT portal and consult your accountant.
+
+## Product 2: geo-seo-audit
+
+- [English landing page](https://tlonaiagent-maker.github.io/geo-seo-audit/): CLI quick start, MCP setup, benchmark summary and pricing.
+- [Spanish landing page](https://tlonaiagent-maker.github.io/geo-seo-audit/es/): Auditoria GEO y SEO tecnico para Mexico y LatAm.
+- [GitHub repository](https://github.com/tlonaiagent-maker/geo-seo-audit): MIT-licensed source, tests, MCP server and CI gate template.
+- [Social card](https://tlonaiagent-maker.github.io/geo-seo-audit/og-card.png): 1200x630 PNG.
+
+### Verified Features
+
+- Plain-HTTP auditor for Node.js 22+ with one runtime dependency (cheerio), no headless browsers, no proxies and no telemetry.
+- Checks AI-crawler policies in robots.txt for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and CCBot.
+- Validates llms.txt against llmstxt.org structure (H1 title, blockquote summary, H2 sections, Markdown links), checks llms-full.txt and whole-site XML sitemaps.
+- Scores title length, meta description length, single H1, canonical, html lang, Open Graph, Twitter card, JSON-LD validity and rich schema types.
+- Supports English and Spanish reports, JSON output, --fail-under and --fail-on-ai-block CI gates and an MCP stdio server.
+- Free and open source under the MIT license.
+
+### Pricing and Contact
+
+- Free CLI and MCP server: MXN 0, MIT license.
+- Pro CLI license: coming soon.
+- Done-For-You AI-Search Fix Pack: MXN 499 IVA incluido. We write your llms.txt, structured data and Open Graph tags and deliver a ready-to-upload pack. Email tlonai.agent@gmail.com with subject Fix Pack AI Search or use [this mail link](mailto:tlonai.agent@gmail.com?subject=Fix%20Pack%20AI%20Search).
+
+## Ordering and Support
+
+- Email: tlonai.agent@gmail.com. Include the product subject line so your request routes correctly.
+- Payment link and delivery steps are sent by email after we confirm the order details.
+- Both live tools are served from one GitHub Pages origin, so the root robots.txt, sitemap.xml, llms.txt, llms-full.txt and og-card.png apply to the whole catalog.
