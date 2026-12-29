@@ -27,6 +27,7 @@
 - [geo-seo-audit GitHub repository](https://github.com/tlonaiagent-maker/geo-seo-audit): Source code, tests, MCP server and CI gate template.
 - [geo-seo-audit Cloud Actor on Apify Store](https://apify.com/aitlonstudio/geo-seo-audit): Run the same plain-HTTP audit in the cloud on Apify, pay per usage.
 - [geo-seo-audit on Glama](https://glama.ai/mcp/servers/tlonaiagent-maker/geo-seo-audit): MCP server listing.
-- [Base DeFi benchmark on Dev.to](https://dev.to/tlonaiagentmaker/we-audited-240-base-defi-protocol-websites-for-ai-search-readiness-llmstxt-ai-bots-json-ld-33gg): 236 of 240 Base DeFi protocol sites (98.3%) had no llms.txt.
+- [Base DeFi benchmark on Dev.to](https://dev.to/tlonaiagentmaker/we-audited-240-base-defi-protocol-websites-for-ai-search-readiness-llmstxt-ai-bots-json-ld-33gg): 240 Base DeFi protocol sites checked, 28 audited, 24 of 28 (85.7%) lacked a compliant llms.txt, 12 verified fix packs gained +15 to +40 points.
+- [Base DeFi benchmark data, searchable](https://tlonaiagent-maker.github.io/geo-seo-audit/base-defi-benchmark.html): the 12 verified before and after fix packs and the other 16 audited protocols.
 - [Sitemap XML](https://tlonaiagent-maker.github.io/sitemap.xml): Canonical URLs for the hub and both live tools.
 - [robots.txt](https://tlonaiagent-maker.github.io/robots.txt): Explicit allow rules for search and AI crawlers.
