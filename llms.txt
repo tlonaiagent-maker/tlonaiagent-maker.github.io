@@ -17,6 +17,7 @@
 ## Pricing and Contact
 
 - cfdi-69b-local Pro Offline: MXN 349 IVA incluido. [Buy Pro Offline on Gumroad (MXN 349, instant download)](https://tlonai.gumroad.com/l/cfdi-69b-local-pro). Questions: email tlonai.agent@gmail.com with subject PRO CFDI 69-B: [Request Pro Offline](mailto:tlonai.agent@gmail.com?subject=PRO%20CFDI%2069-B).
+- geo-seo-audit AI-Search Fix Pack (Mexico, self-serve): MXN 499 IVA incluido. [Pay MXN 499 on Mercado Pago](https://mpago.li/21ELagN). After you pay, send your domain and payment receipt to tlonai.agent@gmail.com so we can prepare and deliver your pack.
 - geo-seo-audit Done-For-You AI-Search Fix Pack: MXN 499 IVA incluido. Email tlonai.agent@gmail.com with subject Fix Pack AI Search: [Request Fix Pack](mailto:tlonai.agent@gmail.com?subject=Fix%20Pack%20AI%20Search).
 - geo-seo-audit self-serve AI-search audit: 25 USDC on Base (chainId 8453) to 0x211b94e1569c80B6ECDa09F564de9C7250725361. Official Base USDC contract: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913. Email the transaction hash and your domain to tlonai.agent@gmail.com. Payment is verified on-chain. [Self-serve checkout](https://tlonaiagent-maker.github.io/geo-seo-audit/#usdc-base).
 - geo-seo-audit Pro CLI license: coming soon. Free CLI and MCP server remain open source under MIT.
