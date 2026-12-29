@@ -39,6 +39,8 @@
 - [Spanish landing page](https://tlonaiagent-maker.github.io/geo-seo-audit/es/): Auditoria GEO y SEO tecnico para Mexico y LatAm.
 - [GitHub repository](https://github.com/tlonaiagent-maker/geo-seo-audit): MIT-licensed source, tests, MCP server and CI gate template.
 - [Cloud Actor (Apify Store)](https://apify.com/aitlonstudio/geo-seo-audit): Public Apify Actor that runs the same plain-HTTP audit in the cloud and returns one dataset row per URL.
+- [Glama MCP listing](https://glama.ai/mcp/servers/tlonaiagent-maker/geo-seo-audit): geo-seo-audit as an MCP server.
+- [Base DeFi benchmark (Dev.to)](https://dev.to/tlonaiagentmaker/we-audited-240-base-defi-protocol-websites-for-ai-search-readiness-llmstxt-ai-bots-json-ld-33gg): we audited 240 Base DeFi protocol sites and 236 of 240 (98.3%) had no llms.txt.
 - [Social card](https://tlonaiagent-maker.github.io/geo-seo-audit/og-card.png): 1200x630 PNG.
 
 ### Verified Features
@@ -54,10 +56,12 @@
 
 - Free CLI and MCP server: MXN 0, MIT license.
 - Pro CLI license: coming soon.
+- Self-serve AI-search audit: 25 USDC on Base (Base Mainnet, chainId 8453). Send to 0x211b94e1569c80B6ECDa09F564de9C7250725361. Official Base USDC contract: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913. Then email the transaction hash and your domain to tlonai.agent@gmail.com. The payment is verified on-chain through a Base RPC. [Self-serve checkout](https://tlonaiagent-maker.github.io/geo-seo-audit/#usdc-base).
 - Done-For-You AI-Search Fix Pack: MXN 499 IVA incluido. We write your llms.txt, structured data and Open Graph tags and deliver a ready-to-upload pack. Email tlonai.agent@gmail.com with subject Fix Pack AI Search or use [this mail link](mailto:tlonai.agent@gmail.com?subject=Fix%20Pack%20AI%20Search).
 
 ## Ordering and Support
 
 - Email: tlonai.agent@gmail.com. Include the product subject line so your request routes correctly.
-- Payment link and delivery steps are sent by email after we confirm the order details.
+- MXN orders: payment link and delivery steps are sent by email after we confirm the order details.
+- USDC orders: pay on Base first, then email the transaction hash and domain.
 - Both live tools are served from one GitHub Pages origin, so the root robots.txt, sitemap.xml, llms.txt, llms-full.txt and og-card.png apply to the whole catalog.
