@@ -24,5 +24,6 @@
 
 - [cfdi-69b-local GitHub repository](https://github.com/tlonaiagent-maker/cfdi-69b-local): Source code, fixtures, tests and offline build scripts.
 - [geo-seo-audit GitHub repository](https://github.com/tlonaiagent-maker/geo-seo-audit): Source code, tests, MCP server and CI gate template.
+- [geo-seo-audit Cloud Actor on Apify Store](https://apify.com/aitlonstudio/geo-seo-audit): Run the same plain-HTTP audit in the cloud on Apify, pay per usage.
 - [Sitemap XML](https://tlonaiagent-maker.github.io/sitemap.xml): Canonical URLs for the hub and both live tools.
 - [robots.txt](https://tlonaiagent-maker.github.io/robots.txt): Explicit allow rules for search and AI crawlers.
