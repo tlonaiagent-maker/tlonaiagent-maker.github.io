@@ -38,6 +38,7 @@
 - [English landing page](https://tlonaiagent-maker.github.io/geo-seo-audit/): CLI quick start, MCP setup, benchmark summary and pricing.
 - [Spanish landing page](https://tlonaiagent-maker.github.io/geo-seo-audit/es/): Auditoria GEO y SEO tecnico para Mexico y LatAm.
 - [GitHub repository](https://github.com/tlonaiagent-maker/geo-seo-audit): MIT-licensed source, tests, MCP server and CI gate template.
+- [Cloud Actor (Apify Store)](https://apify.com/aitlonstudio/geo-seo-audit): Public Apify Actor that runs the same plain-HTTP audit in the cloud and returns one dataset row per URL.
 - [Social card](https://tlonaiagent-maker.github.io/geo-seo-audit/og-card.png): 1200x630 PNG.
 
 ### Verified Features
