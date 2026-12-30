@@ -5,6 +5,8 @@
 ## Live Tools
 
 - [cfdi-69b-local v0.2.1](https://tlonaiagent-maker.github.io/cfdi-69b-local/): Offline Mexico CFDI 3.3 and 4.0 XML to 5-sheet Excel converter and SAT Article 69-B (EFOS) auditor. Free demo allows 25 XMLs per batch and 25 RFCs per lookup. Pro Offline costs MXN 349 IVA incluido with unlimited XMLs and RFCs, standalone HTML and CLI.
+- [Buscador Lista Negra SAT 69-B (EFOS) por RFC](https://tlonaiagent-maker.github.io/cfdi-69b-local/buscador-69b.html): Free offline Cierre Anual 2026 checker for up to 25 RFCs per lookup, with local SAT CSV override and CSV export.
+- [Convertir XML CFDI 3.3 y 4.0 a Excel (.xlsx)](https://tlonaiagent-maker.github.io/cfdi-69b-local/xml-cfdi-a-excel.html): Cierre Anual 2026 guide to the 5-sheet Excel workbook, TipoDeComprobante split and 69-B alerts without uploading files.
 - [geo-seo-audit](https://tlonaiagent-maker.github.io/geo-seo-audit/): Open-source MIT CLI and MCP stdio server for Node.js 22+. Audits AI-crawler robots.txt rules, llms.txt compliance, XML sitemaps, JSON-LD, Open Graph and technical SEO over plain HTTP.
 - [geo-seo-audit en español](https://tlonaiagent-maker.github.io/geo-seo-audit/es/): Página en español con la auditoría GEO y SEO técnico, ejemplos y oferta del paquete listo para subir.
 - [Expanded context (llms-full.txt)](https://tlonaiagent-maker.github.io/llms-full.txt): Full Markdown reference for both tools, verified features, live URLs and honest pricing.
@@ -20,7 +22,7 @@
 - geo-seo-audit AI-Search Fix Pack (Mexico, self-serve): MXN 499 IVA incluido. [Pay MXN 499 on Mercado Pago](https://mpago.li/21ELagN). After you pay, send your domain and payment receipt to tlonai.agent@gmail.com so we can prepare and deliver your pack.
 - geo-seo-audit Done-For-You AI-Search Fix Pack: MXN 499 IVA incluido. Email tlonai.agent@gmail.com with subject Fix Pack AI Search: [Request Fix Pack](mailto:tlonai.agent@gmail.com?subject=Fix%20Pack%20AI%20Search).
 - geo-seo-audit self-serve AI-search audit: 25 USDC on Base (chainId 8453) to 0x211b94e1569c80B6ECDa09F564de9C7250725361. Official Base USDC contract: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913. Email the transaction hash and your domain to tlonai.agent@gmail.com. Payment is verified on-chain. [Self-serve checkout](https://tlonaiagent-maker.github.io/geo-seo-audit/#usdc-base).
-- geo-seo-audit Pro CLI license: coming soon. Free CLI and MCP server remain open source under MIT.
+- geo-seo-audit Pro Offline + AI-Search Fix-Pack Generator (v0.4.2): USD 19 one-time, instant download. [Buy Pro Offline on Gumroad (USD 19)](https://tlonai.gumroad.com/l/geo-seo-audit-pro). Unlocks 250-page sitemap and batch audits, white-label EN/ES reports, all 3 MCP tools without a key, and an unlimited local Fix-Pack generator. Works with cards and PayPal worldwide. Free CLI and MCP server remain open source under MIT.
 
 ## Source and Machine Files
 
