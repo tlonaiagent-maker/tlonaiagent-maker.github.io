@@ -41,7 +41,9 @@
 - [Spanish landing page](https://tlonaiagent-maker.github.io/geo-seo-audit/es/): Auditoria GEO y SEO tecnico para Mexico y LatAm.
 - [GitHub repository](https://github.com/tlonaiagent-maker/geo-seo-audit): MIT-licensed source, tests, MCP server and CI gate template.
 - [Cloud Actor (Apify Store)](https://apify.com/aitlonstudio/geo-seo-audit): Public Apify Actor that runs the same plain-HTTP audit in the cloud and returns one dataset row per URL.
-- [Glama MCP listing](https://glama.ai/mcp/servers/tlonaiagent-maker/geo-seo-audit): geo-seo-audit as an MCP server.
+- [Glama MCP listing](https://glama.ai/mcp/servers/tlonaiagent-maker/geo-seo-audit): geo-seo-audit as an MCP server, Grade B.
+- [1-click .mcpb for Claude Desktop](https://github.com/tlonaiagent-maker/geo-seo-audit/releases/download/v0.4.2/geo-seo-audit-0.4.2.mcpb): Download geo-seo-audit-0.4.2.mcpb and open it with Claude Desktop.
+- [Official MCP Registry listing](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.tlonaiagent-maker/geo-seo-audit): io.github.tlonaiagent-maker/geo-seo-audit. CLI install from GitHub: npx -y github:tlonaiagent-maker/geo-seo-audit https://example.com
 - [Base DeFi benchmark (Dev.to)](https://dev.to/tlonaiagentmaker/we-audited-240-base-defi-protocol-websites-for-ai-search-readiness-llmstxt-ai-bots-json-ld-33gg): we checked 240 Base DeFi protocol sites, audited 28 with a public contact email and live MX, and 24 of 28 (85.7%) lacked a compliant llms.txt. 12 verified fix packs gained +15 to +40 points.
 - [Base DeFi benchmark data, searchable](https://tlonaiagent-maker.github.io/geo-seo-audit/base-defi-benchmark.html): the 12 verified before and after fix packs and the other 16 audited protocols.
 - [Social card](https://tlonaiagent-maker.github.io/geo-seo-audit/og-card.png): 1200x630 PNG.
